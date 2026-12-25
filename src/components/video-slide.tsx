@@ -167,7 +167,7 @@ export function VideoSlide({ video: initial, active, me, onHide }: { video: Vide
           {v.repostedBy && <div className="chip" style={{ marginBottom: 8, background: "#0007" }}><Repeat2 size={13} />{v.repostedBy} reposted</div>}
           <div className="row" style={{ gap: 8 }}>
             <UserName username={v.author.username} verified={v.author.isVerified} />
-            <span className="muted" style={{ fontSize: 13 }}>· {ago(v.createdAt)}</span>
+            <span className="muted" style={{ fontSize: 13 }} suppressHydrationWarning>· {ago(v.createdAt)}</span>
           </div>
           {(v.duetOf || v.stitchOf) && (
             <div style={{ fontSize: 13, marginTop: 4 }} className="muted">
