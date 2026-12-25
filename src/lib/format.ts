@@ -13,8 +13,8 @@ export function timeAgo(date: Date | string) {
   if (hours < 24) return `${hours}h`;
   const days = Math.floor(hours / 24);
   if (days < 7) return `${days}d`;
-  if (days < 365) return new Date(date).toLocaleDateString("en-IN", { day: "numeric", month: "short" });
-  return new Date(date).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+  if (days < 365) return new Date(date).toLocaleDateString("en-IN", { day: "numeric", month: "short", timeZone: "Asia/Kolkata" });
+  return new Date(date).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Kolkata" });
 }
 
 export function duration(sec: number | null | undefined) {
